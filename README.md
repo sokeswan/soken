@@ -34,7 +34,7 @@ $\color{#ff6d91}{\textsf{⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔}}$
 </details>
 
 <details>
-<summary>$\color{#ff9d60}{\textsf{check out my alt github!}}$</summary>
+<summary>$\color{#ff9d60}{\textsf{check out my other github accounts!}}$</summary>
 
 
 ---
