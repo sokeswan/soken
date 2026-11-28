@@ -5,17 +5,17 @@
 ![image alt](https://github.com/sokeswan/soken/blob/main/Untitled317_20261108204047.png)
 $\color{#ffd77c}{\textsf{⠀⠀𓏵     sp/sx   ノ  5w4}}$
 
-⠀⠀ $\color{#ff9d60}{\textsf{he/him  ﹕  lover  ℰ  loved}}$
+⠀⠀ $\color{#ffd77c}{\textsf{he/him  ﹕  lover  ℰ  loved}}$
 
-⠀⠀ $\color{#ff6d91}{\textsf{ʸᵒᵘ ᶜᵃⁿ ˡᵉᵃᵈ˒ ᵇᵘᵗ ˡᵉᵃᵈ ʷʰᵉʳᵉ ?}}$
+⠀⠀ $\color{#ffd77c}{\textsf{ʸᵒᵘ ᶜᵃⁿ ˡᵉᵃᵈ˒ ᵇᵘᵗ ˡᵉᵃᵈ ʷʰᵉʳᵉ ?}}$
 
 
 ![image alt](tumblr_804140c4f7370ee557f0cdcd3493a940_8f3d0ac1_100.gif) 
 
-⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
+$\color{#ff6d91}{\textsf{⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔}}$
 ![image alt](Untitled473_20261013002423.png) 
 <details>
-<summary>$\color{#ff6d91}{\textsf{links!}}$</summary>
+<summary>$\color{#ff9d60}{\textsf{links!}}$</summary>
 
 
 ---
@@ -34,7 +34,7 @@ $\color{#ffd77c}{\textsf{⠀⠀𓏵     sp/sx   ノ  5w4}}$
 </details>
 
 <details>
-<summary>$\color{#ff6d91}{\textsf{check out my alt github!}}$</summary>
+<summary>$\color{#ff9d60}{\textsf{check out my alt github!}}$</summary>
 
 
 ---
@@ -46,10 +46,10 @@ $\color{#ffd77c}{\textsf{⠀⠀𓏵     sp/sx   ノ  5w4}}$
 
 </details>
 
-⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
+$\color{#ff6d91}{\textsf{⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔}}$
 
 ![image alt](tumblr_cc39c18ed806a10466efecbc1008152d_4f092fa6_540.png) 
 
 ![image alt](https://github.com/sokeswan/soken/blob/main/slicers.gif) 
 
-README contributed with @ziic0rr ♡
+$\color{#ff9d60}{\textsf{README contributed with @ziic0rr ♡}}$
