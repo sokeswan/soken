@@ -50,4 +50,6 @@ $\color{#ffd77c}{\textsf{⠀⠀𓏵     sp/sx   ノ  5w4}}$
 
 ![image alt](tumblr_cc39c18ed806a10466efecbc1008152d_4f092fa6_540.png) 
 
+![image alt](https://github.com/sokeswan/soken/blob/main/slicers.gif) 
+
 README contributed with @ziic0rr ♡
