@@ -61,7 +61,7 @@ $\color{#ff6d91}{\textsf{⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔}}$
 ---
 $\color{#ff9d60}{\textsf{most of these are from my pinterest!}}$
 $\color{#ff9d60}{\textsf{please credit me if you want to use them!}}$
-
+recommend check out my artworks on toyhouse, tiktok and kofi
 
 
 </details>
