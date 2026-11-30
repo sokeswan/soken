@@ -38,6 +38,8 @@ $\color{#ff6d91}{\textsf{⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔}}$
 
 
 ---
+$\color{#ff9d60}{\textsf{these are made for my system!}}$
+
 [ParrotX2s](https://github.com/ParrotX2s) 
 
 [Averythemayos](https://github.com/Averythemayos) 
