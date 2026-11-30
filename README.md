@@ -54,4 +54,14 @@ $\color{#ff6d91}{\textsf{⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔}}$
 
 ![image alt](https://github.com/sokeswan/soken/blob/main/slicers.gif) 
 
+<summary>$\color{#ff9d60}{\textsf{artworks!}}$</summary>
+
+
+---
+$\color{ff9d60}{\textsf{most of these are from my pinterest @sokeswan!}}$
+
+
+</details>
+
+
 $\color{#ff9d60}{\textsf{README contributed with @ziic0rr ♡}}$
