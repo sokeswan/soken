@@ -59,7 +59,8 @@ $\color{#ff6d91}{\textsf{⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔}}$
 
 
 ---
-$\color{#ff9d60}{\textsf{most of these are from my pinterest! please credit me if you want to use them!}}$
+$\color{#ff9d60}{\textsf{most of these are from my pinterest!}}$
+$\color{#ff9d60}{\textsf{please credit me if you want to use them!}}$
 
 
 
