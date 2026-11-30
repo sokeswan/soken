@@ -38,7 +38,7 @@ $\color{#ff6d91}{\textsf{⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔}}$
 
 
 ---
-$\color{#ff9d60}{\textsf{these are made for my system (did/osdd)!!}}$
+$\color{#ff9d60}{\textsf{these are made for my system ♡ did/osdd!}}$
 
 [ParrotX2s](https://github.com/ParrotX2s) 
 
