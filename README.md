@@ -59,9 +59,6 @@ $\color{#ff6d91}{\textsf{⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔}}$
 
 
 ---
-$\color{ff9d60}{\textsf{most of these are from my pinterest @sokeswan!}}$
-
-
 
 </details>
 
